@@ -6,7 +6,7 @@ const connectMySQL = require("./config/mysql");
 
 const departmentRoutes = require("./routes/departmentRoutes");
 const companyRoutes = require("./routes/companyRoutes");
-const authRoutes = require("./routes/authRoutes"); // new auth routes
+const authRoutes = require("./routes/authRoutes"); 
 
 dotenv.config();
 
